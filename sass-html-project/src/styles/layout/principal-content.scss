@@ -1,0 +1,84 @@
+.principal-content {
+    background-image: url('/sass-html-project/src/styles/layout/web\ \(1\).jpg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    overflow: hidden;
+    article{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .content-one{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: stretch;
+        .description{
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+            padding-bottom: 70px;
+            padding-left: 20px;
+            h3{
+                font-size: 40px;
+                color: rgb(0, 0, 0);
+                text-align: start;
+                margin-bottom: 0px;
+            }
+            .model{
+                font-size: 20px;
+                color: rgb(145, 145, 145);
+                text-align: start;
+                margin-top: 0px;
+            }
+            p{
+            font-size: 18px;
+            color: rgb(8, 8, 8);
+            text-align: start;
+            margin: 0px;
+            padding-top: 0px;
+            width: 30%;
+            }
+        }
+        h1{
+            width: 60%;
+            font-size: 60px;
+            color: rgb(0, 0, 0);
+            text-align: start;
+            margin-bottom: 20px;
+            padding-left: 20px;
+        }
+    }
+    .content-two{
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: start;
+        align-items: end;
+        padding-top: 80px;
+        padding-right: 20px;
+        .review{
+            width: 30%;
+            h2{
+                font-size: 20px;
+                color: rgb(0, 0, 0);
+                text-align: start;
+                margin: 0px;
+                width: 100%;
+            }
+        }
+    }
+}

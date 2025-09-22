@@ -1,0 +1,16 @@
+{
+  "name": "sass-html-project",
+  "version": "1.0.0",
+  "description": "A project using Sass for styling alongside HTML.",
+  "main": "src/index.html",
+  "scripts": {
+    "sass": "sass src/styles/main.scss src/styles/main.css --watch"
+  },
+  "dependencies": {
+    "sass": "^1.32.0"
+  },
+  "devDependencies": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
